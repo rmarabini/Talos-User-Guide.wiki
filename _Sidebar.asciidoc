@@ -1,0 +1,2 @@
+* link:Home[Home]
+** link:MicrosopeStatus[Microscope Status]
