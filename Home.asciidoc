@@ -1,7 +1,4 @@
-image::https://github.com/rmarabini/Talos-User-Guide/blob/master/Images/Common/logo2.png[Micorscopy Service  logo, width=75,link=https://github.com/rmarabini/Talos-User-Guide/wiki]
-CNB/CIB Microscope Facility
-
-***
+== CNB/CIB Microscope Facility
 
 === Goal
 This user guide describe how to record movies using the CNB/CIB Talos microscope and process then using Scipion
