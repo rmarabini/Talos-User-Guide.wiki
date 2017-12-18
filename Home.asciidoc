@@ -1,5 +1,4 @@
-== CNB/CIB Microscope Facility
-
+# User Guide
 === Goal
 This user guide describe how to record movies using the CNB/CIB Talos microscope and process then using Scipion
 
