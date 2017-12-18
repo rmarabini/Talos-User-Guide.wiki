@@ -1,6 +1,5 @@
 * link:Home[Home]
 ** link:MicrosopeStatus[Microscope Status]
-** link:MicrosopeStatus[Microscope Status]
 ** link:LoadSample[Load Sample]
 ** link:CheckGridQuality[Check Grid Quality]
 ** link:Atlas[Atlas]
