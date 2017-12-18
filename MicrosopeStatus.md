@@ -5,5 +5,6 @@ Table of Contents:
 *  [Temperature](#temperature) 
 
 ### Vacuum
+Before loading the sample check vacuum value in Tab Setup
 
 ### Temperature
