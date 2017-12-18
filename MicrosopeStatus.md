@@ -21,3 +21,4 @@ In tab *autoloader* check Ni levels and Ni temperature (as shown in image below)
 
 ![temperature](https://github.com/rmarabini/Talos-User-Guide/blob/master/Images/MicroscopeStatus/temperature.jpg)
 
+<p align="right">TNext link:LoadSample[Load Sample]</p>
