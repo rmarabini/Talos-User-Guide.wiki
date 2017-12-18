@@ -8,7 +8,7 @@ This user guide describe how to record movies using the CNB/CIB Talos microscope
 
 === Main Sections
 
- 1. Microscope Status
+ 1. link:MicrosopeStatus[Microscope Status]
  1. Load Sample
  1. Check Grid Quality
  1. Atlas
