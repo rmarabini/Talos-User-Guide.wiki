@@ -6,4 +6,4 @@
 ** link:Atlas[Atlas]
 ** link:EPUSession[EPU Session]
 ** link:OpticalSetup[Optical Setup]
-** link:AutomaticAcquisition:[Automatic Acquisition]
+** link:AutomaticAcquisition[Automatic Acquisition]
