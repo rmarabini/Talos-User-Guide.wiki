@@ -1,6 +1,17 @@
 image::https://github.com/rmarabini/Talos-User-Guide/blob/master/Images/Common/logo2.png[Micorscopy Service  logo, width=75,link=https://github.com/rmarabini/Talos-User-Guide/wiki]
+CNB/CIB Microscope Facility
+
 ***
 
- * [Microscope Status](microscopeStatus)
- * 
+=== Goal
+This user guide describe how to record movies using the CNB/CIB Talos microscope and process then using Scipion
 
+=== Main Sections
+
+ 1. Microscope Status
+ 1. Load Sample
+ 1. Check Grid Quality
+ 1. Atlas
+ 1. EPU Session
+ 1. Optical Setup
+ 1. Automatic Acquisition
