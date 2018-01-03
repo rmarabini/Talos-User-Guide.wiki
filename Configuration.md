@@ -9,3 +9,6 @@ Table of Contents:
    * CAPP: 192.168.30.1 (10Gb fiber)   -> microscope (switch) - storage
    * TEM: 192.168.10.2 (1Gb cuper) -> storage - PC (scipionbox, PC mic, etc)
    * TEM_fiber: 192.168.10.3 (10Gb fiber) -> storage - PC (scipionbox, PC mic, etc)
+ * ScipionBox
+   * enp0s25, 192.168.10.100  -> scipiobox - storagr
+   * enp5s0, 150.244.87.252 -> scipionbox - LAN
