@@ -1,7 +1,8 @@
 # Network Configuration
 
 Table of Contents:
-*  [IPs](#Ips)
+* [IPs](#Ips)
+* [Diaram](#Diagram)
 
 ### IPs
 
@@ -12,3 +13,5 @@ Table of Contents:
  * ScipionBox
    * enp0s25, 192.168.10.100  -> scipiobox - storagr
    * enp5s0, 150.244.87.252 -> scipionbox - LAN
+
+![temperature](https://github.com/rmarabini/Talos-User-Guide/blob/master/Images/MicroscopeStatus/temperature.jpg)
