@@ -2,7 +2,7 @@
 
 Table of Contents:
 * [IPs](#Ips)
-* [Diaram](#Diagram)
+* [Diagram](#Diagram)
 
 ### IPs
 
