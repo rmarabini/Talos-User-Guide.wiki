@@ -1,8 +1,8 @@
 # Network Configuration
 
 Table of Contents:
-* [IPs](#Ips)
-* [Diagram](#Diagram)
+* [IPs](#ips)
+* [Diagram](#diagram)
 
 ### IPs
 
@@ -14,4 +14,5 @@ Table of Contents:
    * enp0s25, 192.168.10.100  -> scipiobox - storage
    * enp5s0, 150.244.87.252 -> scipionbox - LAN
 
+### Diagram
 ![netDiagram](https://github.com/rmarabini/Talos-User-Guide/blob/master/Images/NetworkConfiguration/configuration.png)
