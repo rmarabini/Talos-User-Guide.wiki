@@ -10,5 +10,5 @@ Before loading sample check vacuum and temperature values.
 
  * Storage
    * CAPP: 192.168.30.1 (10Gb fiber)   -> microscope (switch) - storage
-   * Customer: 192.168.30.1 (10Gb fiber) -> storage - PC (scipionbox, PC mic, etc)
    * TEM: 192.168.30.2 (1Gb cuper) -> storage - PC (scipionbox, PC mic, etc)
+   * TEM_fiber: 192.168.30.1 (10Gb fiber) -> storage - PC (scipionbox, PC mic, etc)
