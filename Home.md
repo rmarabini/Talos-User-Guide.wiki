@@ -13,4 +13,7 @@ This user guide describe how to record movies using the CNB/CIB Talos microscope
  1. link:AutomaticAcquisition[Automatic Acquisition]
  1. link:EMserver[EMserver]  
  1. link:Scipion[Scipion]
- 1. link:Configuration[Network configuration]
+
+***
+
+ 1. link:Configuration[Network Configuration]
