@@ -35,3 +35,12 @@ Most of the time the server will be running. If this is not the case start it by
 In case you want to clean all jobs sent by  _EMadmin_ (usually to restart it) type in a terminal.
 
 > lsof -i tcp:8000 | awk 'NR!=1 {print $2}' | xargs kill
+
+### Gui Description
+
+The GUI presents the following tabs:
+ 
+  * create project
+  * create report
+  * statistics
+  * log-in/sign-in
