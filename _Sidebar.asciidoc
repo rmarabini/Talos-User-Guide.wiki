@@ -8,4 +8,4 @@
 ** link:AutomaticAcquisition[Automatic Acquisition]
 ** link:EMserver[EMserver]
 ** link:Scipion[Scipion]
-** link:Configuration[Network configuration]
+** link:Configuration[Network Configuration]
