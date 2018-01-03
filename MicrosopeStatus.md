@@ -1,7 +1,7 @@
 # Microscope Status
 
 Table of Contents:
-*  [Vacuum](#Vacuum)
+*  [Vacuum](#vacuum)
 *  [Temperature](#temperature) 
 
 Before loading sample check vacuum and temperature values.
