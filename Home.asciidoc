@@ -16,4 +16,4 @@ This user guide describe how to record movies using the CNB/CIB Talos microscope
 
 ***
 
- 1. link:Configuration[Network Configuration]
+ * link:Configuration[Network Configuration]
