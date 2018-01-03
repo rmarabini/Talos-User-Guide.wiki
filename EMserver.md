@@ -4,10 +4,27 @@ Table of Contents:
 * [Introduction](#introduction)
 * [Start Server](#start)
 * [Clean all Jobs](#clean)
+* [Gui Description](#gui)
 
 
 ### Introduction
-   To be done
+   `EMserver` is the user interface that satisifies the following funtions:
+  * User perspective
+    * Creates the set of directories used by the microscope (EPU) to save the movies
+    * Starts `Scipion` image processing workflow   
+    * backups the data to a disk/remote-machine
+    * Produces a (pdf) report of the current data acquisition
+    * Print the URL where a live (html) is been displayed 
+  * Administrator perspective:
+    * Adds new workflows
+    * Manages user accounts
+    * Gives access to the database in which data is persisted
+  * Statistics
+    * plots resolution of the different data acquisitions
+    * plot astigmatism of the different data acquisitions
+    
+
+This is a client-server utility. Usually the server is running (if not see section [Start Server](#start)) and users may connect to the it from any browser at address http://localhost:8000. 
 
 ### Start Server
 Most of the time the server will be running. If this is not the case start it by typing in a terminal:
