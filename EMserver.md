@@ -24,7 +24,7 @@ Table of Contents:
     * plot astigmatism of the different data acquisitions
     
 
-This is a client-server utility. Usually the server is running (if not see section [Start Server](#start)) and users may connect to the it from any browser at address http://localhost:8000. 
+This is a client-server utility. Usually the server is running (if not see section [Start Server](#start)) and users may connect to it from any browser at address http://localhost:8000. 
 
 ### Start Server
 Most of the time the server will be running. If this is not the case start it by typing in a terminal:
