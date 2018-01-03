@@ -18,7 +18,7 @@ Table of Contents:
   * Administrator perspective:
     * Adds new workflows
     * Manages user accounts
-    * Gives access to the database in which data is persisted
+    * Gives access to the database in which the data used in the statistics is persisted
   * Statistics
     * plots resolution of the different data acquisitions
     * plot astigmatism of the different data acquisitions
