@@ -12,9 +12,10 @@ Table of Contents:
   * User perspective
     * Creates the set of directories used by the microscope (EPU) to save the movies
     * Starts `Scipion` image processing workflow   
-    * backups the data to a disk/remote-machine
+    * Backups the data to a disk/remote-machine
     * Produces a (pdf) report of the current data acquisition
-    * Print the URL where a live (html) is been displayed 
+    * Print the URL where a live (html) is been displayed
+    * Createe new user accounts
   * Administrator perspective:
     * Adds new workflows
     * Manages user accounts
