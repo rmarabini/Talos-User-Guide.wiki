@@ -31,12 +31,9 @@ This is a client-server utility. Usually the server is running (if not see secti
 
 The GUI presents the following tabs:
  * [Create Project](create-project)
-
- * link:create-project[Create Project]
- * link:create-report[Create Report]
- * link:create-statistics[Create Statistics]
- * link:log-in[Log-In/Sign-In]
- 1. link:MicrosopeStatus[Microscope Status]
+ * [Create Report](create-report)
+ * [Create Statistics](create-statistics)
+ * [Log-In/Sign-In](log)
 
 ### Start Server
 Most of the time the server will be running. If this is not the case start it by typing in a terminal:
