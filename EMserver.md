@@ -1,5 +1,3 @@
-# EMserver
-
 Table of Contents:
 * [Introduction](#introduction)
 * [Gui Description](#gui-description)
