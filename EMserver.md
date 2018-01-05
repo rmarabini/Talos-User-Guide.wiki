@@ -30,6 +30,8 @@ This is a client-server utility. Usually the server is running (if not see secti
 ### Gui Description
 
 The GUI presents the following tabs:
+ * [Create Project](create-project)
+
  * link:create-project[Create Project]
  * link:create-report[Create Report]
  * link:create-statistics[Create Statistics]
