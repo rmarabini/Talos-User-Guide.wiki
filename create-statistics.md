@@ -1,1 +1,1 @@
-to be done
+Here you may see two plots with the averaged resolution (as reported by the CTF estimation programs) and the astigmatism versus time
