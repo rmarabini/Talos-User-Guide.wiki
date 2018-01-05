@@ -2,9 +2,9 @@
 
 Table of Contents:
 * [Introduction](#introduction)
+* [Gui Description](#gui-description)
 * [Start Server](#start-server)
 * [Clean all Jobs](#clean-all-jobs)
-* [Gui Description](#gui-description)
 
 
 ### Introduction
@@ -27,6 +27,15 @@ Table of Contents:
 
 This is a client-server utility. Usually the server is running (if not see section [Start Server](#start-server)) and users may connect to it from any browser at address http://localhost:8000. 
 
+### Gui Description
+
+The GUI presents the following tabs:
+ 
+  * create project
+  * create report
+  * statistics
+  * log-in/sign-in
+
 ### Start Server
 Most of the time the server will be running. If this is not the case start it by typing in a terminal:
 
@@ -39,11 +48,3 @@ In case you want to clean all jobs sent by  _EMadmin_ (usually to restart it) ty
 
 > lsof -i tcp:8000 | awk 'NR!=1 {print $2}' | xargs kill
 
-### Gui Description
-
-The GUI presents the following tabs:
- 
-  * create project
-  * create report
-  * statistics
-  * log-in/sign-in
