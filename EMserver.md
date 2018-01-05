@@ -15,7 +15,7 @@ Table of Contents:
     * Backups the data to a disk/remote-machine
     * Produces a (pdf) report of the current data acquisition
     * Print the URL where a live (html) is been displayed
-    * Createe new user accounts
+    * Creates new user accounts
   * Administrator perspective:
     * Adds new workflows
     * Manages user accounts
