@@ -2,9 +2,9 @@
 
 Table of Contents:
 * [Introduction](#introduction)
-* [Start Server](#startserver)
-* [Clean all Jobs](#clean)
-* [Gui Description](#gui)
+* [Start Server](#start-server)
+* [Clean all Jobs](#clean-all-jobs)
+* [Gui Description](#gui-description)
 
 
 ### Introduction
