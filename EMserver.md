@@ -25,14 +25,14 @@ Table of Contents:
     * plot astigmatism of the different data acquisitions
     
 
-This is a client-server utility. Usually the server is running (if not see section [Start Server](#start)) and users may connect to it from any browser at address http://localhost:8000. 
+This is a client-server utility. Usually the server is running (if not see section [Start Server](#start-server)) and users may connect to it from any browser at address http://localhost:8000. 
 
 ### Start Server
 Most of the time the server will be running. If this is not the case start it by typing in a terminal:
 
 > scipion-start-server
 
-A new instance of the  server can only be started if all the processes started be the last instance have finished. This processed may be ended as described in section [Clean all Jobs](#clean)
+A new instance of the  server can only be started if all the processes started be the last instance have finished. This processed may be ended as described [Here](#clean-all-jobs)
 
 ### Clean all Jobs
 In case you want to clean all jobs sent by  _EMadmin_ (usually to restart it) type in a terminal.
