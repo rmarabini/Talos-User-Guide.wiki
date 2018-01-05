@@ -4,7 +4,8 @@ Table of Contents:
 * [Start Server](#start-server)
 * [Clean all Jobs](#clean-all-jobs)
 
-![screenshoot](https://github.com/rmarabini/Talos-User-Guide/blob/master/Images/EMadmin/eMadmin.png)<br>
+
+![screenshoot](https://github.com/rmarabini/Talos-User-Guide/blob/master/Images/EMadmin/eMadmin.png|width=256)<br>
 *EMadmin screenshoot*<br>
 
 ### Introduction
