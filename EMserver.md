@@ -32,6 +32,8 @@ Most of the time the server will be running. If this is not the case start it by
 
 > scipion-start-server
 
+A new instance of the  server can only be started if all the processes started be the last instance have finished. This processed may be ended as described in section [Clean all Jobs](#clean)
+
 ### Clean all Jobs
 In case you want to clean all jobs sent by  _EMadmin_ (usually to restart it) type in a terminal.
 
