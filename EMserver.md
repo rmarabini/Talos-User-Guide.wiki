@@ -7,9 +7,7 @@ Table of Contents:
 * [Clean all Jobs](#clean-all-jobs)
 
 ![screenshoot](https://github.com/rmarabini/Talos-User-Guide/blob/master/Images/EMadmin/eMadmin.png)<br>
-*EMadmin screenshoot*
-
-{{site.url}}
+*EMadmin screenshoot*<br>
 
 ### Introduction
    `EMserver` is the user interface that satisifies the following funtions:
