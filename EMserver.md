@@ -4,9 +4,9 @@ Table of Contents:
 * [Start Server](#start-server)
 * [Clean all Jobs](#clean-all-jobs)
 
+<img src="https://github.com/rmarabini/Talos-User-Guide/blob/master/Images/EMadmin/eMadmin.png" width="512">
 
-![screenshoot](https://github.com/rmarabini/Talos-User-Guide/blob/master/Images/EMadmin/eMadmin.png|width=256)<br>
-*EMadmin screenshoot*<br>
+*EMadmin screenshoot*
 
 ### Introduction
    `EMserver` is the user interface that satisifies the following funtions:
