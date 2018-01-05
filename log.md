@@ -1,1 +1,1 @@
-to be done
+This interface allows to create new accounts or to login. Password recovery through email is also possible.
