@@ -50,3 +50,24 @@ In case you want to clean all jobs sent by  _EMadmin_ (usually to restart it) ty
 > lsof -i tcp:8000 | awk 'NR!=1 {print $2}' | xargs kill
 
 ### Testing in Einstein
+
+  *  open a vnc conection with Einstein
+    * connect to Einstein using ssh as scipionuser
+    * start the server:    `killall Xvnc4; rm -rf /tmp/.X*-lock; vncserver -geometry 1280x960`
+    * in your computer opena vnc client; vncviewer einstein:PORTNUMBER (usually 1)
+  * Updaet EMadim
+    * cd /home/scipionuser/webservices/EMadmin/src
+    * `git pull`
+  * Update scipion if needed
+    * cd /home/scipionuser/scipion
+    * `git pull`
+    * /home/scipionuser/scipion/scipion install -j 4
+  * Start a virtual environment `vir`
+  * add scipion path to PATH `export PATH=$PATH:scipion`
+  * launch django server: `python manage.py runserver`
+
+  * Execute test (from srec) `python Test/emadmin_test.py`
+  * execute scipion protocols
+  * check html report
+
+
