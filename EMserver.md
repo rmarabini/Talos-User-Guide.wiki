@@ -3,6 +3,7 @@ Table of Contents:
 * [Gui Description](#gui-description)
 * [Start Server](#start-server)
 * [Clean all Jobs](#clean-all-jobs)
+* [Testing in Einstein](#testing-in-einstein)
 
 <img src="https://github.com/rmarabini/Talos-User-Guide/blob/master/Images/EMadmin/eMadmin.png" width="512">
 
@@ -48,3 +49,4 @@ In case you want to clean all jobs sent by  _EMadmin_ (usually to restart it) ty
 
 > lsof -i tcp:8000 | awk 'NR!=1 {print $2}' | xargs kill
 
+### Testing in Einstein
