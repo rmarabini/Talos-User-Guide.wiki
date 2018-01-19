@@ -3,6 +3,7 @@ Table of Contents:
 * [Gui Description](#gui-description)
 * [Start Server](#start-server)
 * [Clean all Jobs](#clean-all-jobs)
+* [Rename Disk label](#rename-disk-label)
 * [Testing in Einstein](#testing-in-einstein)
 
 <img src="https://github.com/rmarabini/Talos-User-Guide/blob/master/Images/EMadmin/eMadmin.png" width="512">
@@ -48,6 +49,14 @@ A new instance of the  server can only be started if all the processes started b
 In case you want to clean all jobs sent by  _EMadmin_ (usually to restart it) type in a terminal.
 
 > lsof -i tcp:8000 | awk 'NR!=1 {print $2}' | xargs kill
+
+### Rename Disk(partition) label
+If you wish to rename the disk label as administrator:
+
+> sudo umount /dev/sdX1
+> administrator@scipionbox:/home/scipionuser/OffloadData$ sudo exfatlabel /dev/sdg1 "servicio_1"
+
+where /dev/sdX1 is the partition name
 
 ### Testing in Einstein
 
