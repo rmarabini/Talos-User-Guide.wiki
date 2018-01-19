@@ -54,7 +54,8 @@ In case you want to clean all jobs sent by  _EMadmin_ (usually to restart it) ty
 If you wish to rename the disk (partition) label as administrator:
 
 > sudo umount /dev/sdX1
-> administrator@scipionbox:/home/scipionuser/OffloadData$ sudo exfatlabel /dev/sdg1 "servicio_1"
+> sudo exfatlabel /dev/sdg1 "servicio_1"
+> sudo mount /dev/sdX1 /media/scipionuser/servicio_1
 
 where /dev/sdX1 is the partition name
 
