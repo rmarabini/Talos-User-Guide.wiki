@@ -3,7 +3,7 @@ Table of Contents:
 * [Gui Description](#gui-description)
 * [Start Server](#start-server)
 * [Clean all Jobs](#clean-all-jobs)
-* [Rename Disk label](#rename-disk-label)
+* [Rename Disk Label](#rename-disk-label)
 * [Testing in Einstein](#testing-in-einstein)
 
 <img src="https://github.com/rmarabini/Talos-User-Guide/blob/master/Images/EMadmin/eMadmin.png" width="512">
@@ -50,8 +50,8 @@ In case you want to clean all jobs sent by  _EMadmin_ (usually to restart it) ty
 
 > lsof -i tcp:8000 | awk 'NR!=1 {print $2}' | xargs kill
 
-### Rename Disk(partition) label
-If you wish to rename the disk label as administrator:
+### Rename Disk Label
+If you wish to rename the disk (partition) label as administrator:
 
 > sudo umount /dev/sdX1
 > administrator@scipionbox:/home/scipionuser/OffloadData$ sudo exfatlabel /dev/sdg1 "servicio_1"
