@@ -2,10 +2,10 @@ Ruska is a NAS used to move data from the CNB cryoEM service. Follows a descript
 
 Table of Contents:
 * [Introduction](#Introduction)
-* [copy_data_only](#copy_data_only)
-* [copy_project_only](#copy_project_only)
-* [copy_data_and_project_only](#copy_data_and_project_only)
-* [copy_remote](#copy_remote)
+* [copy_data_only.py](#copy_data_only)
+* [copy_project_only.py](#copy_project_only)
+* [copy_data_and_project.py](#copy_data_and_project)
+* [copy_remote.py](#copy_remote)
 
 ### Introduction
 The three first scripts are designed to transfer data FROM the CNB network. The fourth one _copy_remote_
@@ -14,7 +14,7 @@ make the data accessible from outside. All scripts must be executed from ruska
 ### copy_data_only
 Copies ONLY the data recorded by the microscope (no Scipion project).
 
-User to execute script: scipionuser
+User to execute script: scipionuser@ruska
 
 USAGE:
 ```
@@ -52,7 +52,7 @@ USB DISK AVAILABLES------------------------
    /volumeUSB2/usbshare
    /volumeUSB1/usbshare
 ```
-
+A log file (named with the projectname) is stored in scipionuser@ruska:Logs).
 ### copy_project_only
 Identical to the previous script but copies ONLY the Scipion project (NOT the data recorded by the microscope.
 
