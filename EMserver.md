@@ -66,7 +66,7 @@ where /dev/sdX1 is the partition name
     * start the server:    `killall Xvnc4; rm -rf /tmp/.X*-lock; vncserver -geometry 1280x960`
     * in your computer opena vnc client; vncviewer einstein:PORTNUMBER (usually 1)
   * Updaet EMadim
-    * cd /home/scipionuser/webservices/EMadmin/src
+    * cd /home/scipionuser/EMadmin/EMadmin/src
     * `git pull`
   * Update scipion if needed
     * cd /home/scipionuser/scipion
