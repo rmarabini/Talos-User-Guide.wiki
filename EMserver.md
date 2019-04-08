@@ -83,10 +83,10 @@ where /dev/sdX1 is the partition name
 
 REmote conection
   * In einstean start server 
-    * vncserver -kill :100: 
+    * vncserver -kill :1
     * rm -rf /tmp/.X11-unix ~/.vnc/*log ~/.vnc/*pid; vncserver -geometry 1280x960 
   * Im client run 
-    * xtigervncviewer -SecurityTypes VncAuth  :2
+    * xtigervncviewer -SecurityTypes VncAuth  :1 o vncviewer einstein.cnb.csic.es:1
 
 
 
