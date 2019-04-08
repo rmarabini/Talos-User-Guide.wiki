@@ -63,7 +63,8 @@ where /dev/sdX1 is the partition name
 
   *  open a vnc conection with Einstein
     * connect to Einstein using ssh as scipionuser
-    * start the server:    `killall Xvnc4; rm -rf /tmp/.X*-lock; vncserver -geometry 1280x960`
+    * start the server:    `vncserver -kill :1; rm -rf /tmp/.X11-unix ~/.vnc/*log ~/.vnc/*pid; vncserver -geometry 1280x960 
+`
     * in your computer opena vnc client; vncviewer einstein:PORTNUMBER (usually 1)
   * Updaet EMadim
     * cd /home/scipionuser/EMadmin/EMadmin/src
